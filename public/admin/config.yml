@@ -1,0 +1,32 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "gallery"
+    label: "Gallery"
+    folder: "public/data"
+    create: false
+    slug: "{{slug}}"
+    fields:
+      - {label: "Gallery Items", name: "items", widget: "list", fields: [
+          {label: "Title", name: "title", widget: "string"},
+          {label: "Category", name: "category", widget: "select", options: ["weddings", "parties", "outdoor", "decorations"]},
+          {label: "Image", name: "image", widget: "image"},
+          {label: "Description", name: "description", widget: "text"}
+        ]}
+
+  - name: "reviews"
+    label: "Reviews"
+    folder: "public/data"
+    create: false
+    fields:
+      - {label: "Reviews List", name: "reviews", widget: "list", fields: [
+          {label: "Name", name: "name", widget: "string"},
+          {label: "Stars", name: "stars", widget: "number", min: 1, max: 5},
+          {label: "Text", name: "text", widget: "text"},
+          {label: "Date", name: "date", widget: "datetime"}
+        ]}

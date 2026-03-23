@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Nimal Perera",
+        "stars": 5,
+        "text": "The most beautiful venue in Kurunegala. The staff was incredibly helpful for our wedding.",
+        "date": "2025-10-15"
+    },
+    {
+        "id": 2,
+        "name": "Sanduni Wijesinghe",
+        "stars": 5,
+        "text": "Amazing atmosphere! The nature-inspired theme made our party feel so fresh and unique.",
+        "date": "2025-12-20"
+    },
+    {
+        "id": 3,
+        "name": "Kamal Siriwardena",
+        "stars": 4,
+        "text": "Excellent service and lovely gardens. Highly recommended for outdoor events.",
+        "date": "2026-01-10"
+    }
+]

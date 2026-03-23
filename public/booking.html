@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Event | Candela Hotel</title>
+    <!-- Same head as index.html -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(27, 48, 34, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <h1 style="color: var(--primary-color);">CANDELA</h1>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" style="color: var(--text-dark);">Home</a>
+                <a href="about.html" style="color: var(--text-dark);">About</a>
+                <a href="services.html" style="color: var(--text-dark);">Services</a>
+                <a href="gallery.html" style="color: var(--text-dark);">Gallery</a>
+                <a href="booking.html" style="color: var(--text-dark);">Book Now</a>
+                <a href="contact.html" style="color: var(--text-dark);">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding" style="margin-top: 80px; background-color: var(--bg-light);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
+                <div data-aos="fade-right">
+                    <h1 style="font-size: 3rem; margin-bottom: 1.5rem;">Reserve Your Date</h1>
+                    <p style="margin-bottom: 2rem;">Host your next event in our luxury gardens and reception halls. Fill
+                        out the form to check availability and get a customized quote from our event planning team.</p>
+                    <div
+                        style="background: white; padding: 30px; border-radius: var(--border-radius); box-shadow: var(--shadow-soft);">
+                        <h3 style="margin-bottom: 1.5rem;">Why Candela?</h3>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 10px;">✓ Stunning Nature Backdrops</li>
+                            <li style="margin-bottom: 10px;">✓ Professional Event Support</li>
+                            <li style="margin-bottom: 10px;">✓ Customizable Packages</li>
+                            <li style="margin-bottom: 10px;">✓ Ample Parking & Security</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-soft);"
+                    data-aos="fade-left">
+                    <form id="event-booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="e.g. +94 77 933 7567"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="event-type">Event Type *</label>
+                            <select id="event-type" class="form-control" required>
+                                <option value="">Select event type</option>
+                                <option value="wedding">Wedding Reception</option>
+                                <option value="party">Private Party</option>
+                                <option value="corporate">Corporate Event</option>
+                                <option value="outdoor">Outdoor Gathering</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Event Date *</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" rows="4"
+                                placeholder="Tell us more about your event..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 8px;">Check
+                            Availability</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CANDELA HOTEL</h3>
+                    <p>Relax. Celebrate. Experience Nature. Your premium event venue in Kurunegala.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Wegolla, Kurunegala, Sri Lanka</p>
+                    <p>+94 77 933 7567</p>
+                    <p>candelahotel@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">WA</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Candela Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>

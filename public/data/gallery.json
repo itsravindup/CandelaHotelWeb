@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Elegant Wedding Reception",
+        "category": "weddings",
+        "image": "assets/images/gallery/wedding-1.jpg",
+        "description": "A beautiful sunset wedding setup in our lush green garden."
+    },
+    {
+        "id": 2,
+        "title": "Garden Party",
+        "category": "parties",
+        "image": "assets/images/gallery/party-1.jpg",
+        "description": "Celebrating life amidst nature with friends and family."
+    },
+    {
+        "id": 3,
+        "title": "Grand Hall Decoration",
+        "category": "decorations",
+        "image": "assets/images/gallery/deco-1.jpg",
+        "description": "Exquisite floral arrangements and luxury lighting."
+    },
+    {
+        "id": 4,
+        "title": "Outdoor Event",
+        "category": "outdoor",
+        "image": "assets/images/gallery/outdoor-1.jpg",
+        "description": "Spacious outdoor venue for corporate and private events."
+    },
+    {
+        "id": 5,
+        "title": "Traditional Ceremony",
+        "category": "weddings",
+        "image": "assets/images/gallery/wedding-2.jpg",
+        "description": "A blend of culture and elegance."
+    },
+    {
+        "id": 6,
+        "title": "Night Celebration",
+        "category": "parties",
+        "image": "assets/images/gallery/party-2.jpg",
+        "description": "Magical atmosphere with fairy lights and music."
+    }
+]
